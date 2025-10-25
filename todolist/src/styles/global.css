@@ -1,0 +1,23 @@
+:root {
+    --black: #252525;
+    --white: #ffffff;
+    --purple: #6C63FF;
+    --purple-light: #C3C1E5
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--white);
+    color: var(--black);
+    font-family: "Roboto", sans-serif;
+    font-weight: 400;
+}
+
+li {
+    list-style: none;
+}

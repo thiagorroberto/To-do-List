@@ -1,0 +1,19 @@
+.container {
+    display: flex;
+    width: 588px;
+
+    justify-content: space-between;
+
+    border-bottom: 1px solid var(--purple-light);
+    padding-bottom: 1rem;
+}
+
+.content {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.button {
+    cursor: pointer;
+}
